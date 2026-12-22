@@ -195,7 +195,7 @@ Type a comment in Arabic (any dialect), English or Franco-Arabic. Each model sho
 
 ## Author and references
 
-**Author:** Icel Tamer Hassan
+**Authors:** Icel Tamer Hassan | Jana Mohamed Abdelhafeez
 
 **References**
 - HAYAA dataset: `youssefreda9/HAYAA`, Hugging Face Hub. See the dataset card for its licence and the original sources.
