@@ -1,3 +1,11 @@
+## 📑 Project Presentation
+
+[View Kindify Presentation ](https://canva.link/qw8gx5qsjsxnxlq)
+
+## 🎥 Project Demo
+
+[Watch Kindify Demo](https://drive.google.com/file/d/11uIBRLWF5_oYHfK45oXORmdryv3BqS4j/view?usp=drive_link)
+
 # Kindify | لُطف — Arabic Toxic Content Detection
 
 **Kindify** classifies an Arabic social-media comment as **Safe** or **Toxic**. It handles Modern Standard Arabic and the major dialects, and its demo also accepts English and Franco-Arabic (Arabizi). The project compares classical machine learning with an Arabic transformer, explains when each one works and when it fails, and closes with two rounds of targeted retraining that fix much of the best model's blind spot. The demo combines three predictors and answers with their majority vote.
